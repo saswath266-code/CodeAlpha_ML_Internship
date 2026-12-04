@@ -1,0 +1,5 @@
+model,cv_roc_auc,cv_recall,cv_accuracy,accuracy,precision,recall_sensitivity,specificity,f1,roc_auc,false_negatives,false_positives
+Logistic Regression,0.9958,0.9529,0.9736,0.9649,0.975,0.9286,0.9861,0.9512,0.996,3,1
+SVM (RBF),0.9957,0.9588,0.9802,0.9825,1.0,0.9524,1.0,0.9756,0.997,2,0
+Gradient Boosting (XGBoost substitute),0.9935,0.9471,0.9692,0.9649,1.0,0.9048,1.0,0.95,0.9934,4,0
+Random Forest,0.9889,0.9353,0.9626,0.9649,1.0,0.9048,1.0,0.95,0.9942,4,0

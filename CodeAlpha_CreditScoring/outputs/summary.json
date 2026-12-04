@@ -1,0 +1,13 @@
+{
+  "best_model": "Logistic Regression",
+  "test_metrics": {
+    "model": "Logistic Regression",
+    "cv_roc_auc": 0.8278,
+    "accuracy": 0.7445,
+    "precision": 0.893,
+    "recall": 0.7478,
+    "f1": 0.814,
+    "roc_auc": 0.8281,
+    "bad_borrower_recall": 0.7347
+  }
+}

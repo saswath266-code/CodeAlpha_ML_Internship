@@ -1,0 +1,6 @@
+model,cv_roc_auc,accuracy,precision,recall,f1,roc_auc,bad_borrower_recall
+Logistic Regression,0.8278,0.7445,0.893,0.7478,0.814,0.8281,0.7347
+Random Forest,0.8126,0.7885,0.8485,0.8729,0.8605,0.8105,0.5386
+Random Forest (tuned),0.8121,0.7915,0.8505,0.8749,0.8625,0.8115,0.5446
+Hist Gradient Boosting,0.8083,0.7475,0.864,0.786,0.8231,0.8017,0.6337
+Decision Tree,0.7504,0.6985,0.8574,0.7157,0.7802,0.7481,0.6475

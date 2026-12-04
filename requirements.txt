@@ -1,0 +1,11 @@
+# Combined requirements for all three projects  ->  pip install -r requirements.txt
+# Python 3.9 - 3.12 recommended
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+joblib>=1.3
+pillow>=10.0
+xgboost>=2.0          # optional (Disease Prediction falls back to sklearn Gradient Boosting without it)
+tensorflow>=2.16      # needed only for Task 3 train_cnn.py / predict_digit.py

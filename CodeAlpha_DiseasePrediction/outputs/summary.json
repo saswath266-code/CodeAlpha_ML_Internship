@@ -1,0 +1,18 @@
+{
+  "dataset": "Breast Cancer (UCI Wisconsin)",
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "model": "Logistic Regression",
+    "cv_roc_auc": 0.9958,
+    "cv_recall": 0.9529,
+    "cv_accuracy": 0.9736,
+    "accuracy": 0.9649,
+    "precision": 0.975,
+    "recall_sensitivity": 0.9286,
+    "specificity": 0.9861,
+    "f1": 0.9512,
+    "roc_auc": 0.996,
+    "false_negatives": 3,
+    "false_positives": 1
+  }
+}
